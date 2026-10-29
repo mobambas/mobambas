@@ -1,16 +1,8 @@
 # 👋 Hi, I'm Shriyansh!
 
-Welcome to my GitHub profile! I'm a passionate developer, STEM enthusiast, incoming freshman at the UCLA Samueli School of Engineering. Here's a bit about me and my journey so far:
+Welcome to my GitHub profile! I'm a passionate developer, STEM enthusiast, and freshman in the UCLA Samueli School of Engineering. Here's a bit about me and my journey so far:
 
 ![image](https://github.com/mobambas/mobambas/assets/99650602/53553092-338d-4b8a-a94e-68dcd30ae564)
-
-## 🚀 About Me
-
-- 🎓 **Certified Entry-Level Python Programmer (PCEP)** with an 87% score.
-- 🌐 Completed the full PCAP course on [openedg.org](http://openedg.org) (Certified Associate-Level Python Programmer).
-- ✍️ **Active Author** on [Medium](https://medium.com/@sg024210041) with around 20 scientific articles, 1000+ impressions, and 25 active followers.
-- 🏅 **Olympiad Achievements**: Top 100 worldwide rankings in multiple Olympiads.
-- 🌟 **Academic Excellence**: All-Time School Topper with 9 A*s & an A out of 10 subjects in IGCSE.
 
 ## 🏆 Achievements
 
@@ -28,7 +20,7 @@ Welcome to my GitHub profile! I'm a passionate developer, STEM enthusiast, incom
 - 📜 **Stanford IoT Course**: Completed.
 - 📜 **Microsoft Certifications**: Multiple Associate and Azure certifications, primarily focused on multimodal generative AI.
 - 💻 Fluent in SQL, HTML, CSS, Python, JavaScript. In the midst of teaching myself Flutter and Flask to deploy my innovations such that they can be conveniently accessed by users.
-- 📜 **SAT Score**: 1540 (790 Math, 750 Reading & Writing).
+- 📜 **Digital SAT Score**: 1540 (790 Math, 750 Reading & Writing).
 
 ## 🌟 Featured Projects
 
@@ -48,12 +40,6 @@ An AI-powered classifier that distinguishes between fine-grained categories of a
 
 ### 🏥 [HealthCare Management App](https://github.com/mobambas/HealthCare_Management_App)
 A comprehensive app designed to streamline healthcare management. Features include patient record management, appointment scheduling, and telemedicine capabilities. Also 
-
-## 🏅 Extracurricular Activities
-
-- 🏀 **School Basketball Team**: Leading PG averaging 15 points per game. Won the national 5th division ACSIS league with an unbeaten record throughout the season. Involved for 4 years. 
-- 🏸 **School Badminton Team**: Vice-captain of the varsity badminton team. Featured in multiple district-level tournaments, and secured podium finishes in several of them. Involved ever since the 5th grade.
-- ⚽ **School Football Team**: Involved in football academies and coachings since 8 years of age, eventually transitioning to focus exclusively on the school team from Grade 9. Won multiple academy awards for player excellence. 
 
 ## 🌍 Community Involvement
 
